@@ -16,4 +16,10 @@ Unique entity in a Blockchain is a ‘block’ which has following properties:
 •	Each transaction is a block with a key to previous block    
 •	Block(s) are stored on a distributed network nodes
 •	Block uses cryptography with public & private key access
+
+**Data mining the transaction in Blockchain**
+Blockchain is a peer to peer networking database called nodes that consists of two types of records-  transactions and blocks. In order to transact user have to join the network using a client application. The client application is like user personal wallet and any transaction that is submitted will be encrypted by public and private key. Owner of the private key will be able to create or update the transaction. Each transaction on an asset is automatically linked to previous state of the asset and linked. 
  
+In a Blockchain network, any node can be used to submit the transaction. Every transaction is encrypted using a unique hash value and  is validated and verified with previous records which are replicated on the Blockchain, once the peer nodes confirm the transaction than its committed which is termed as mining. Committed transaction is replicated across the chain making it impossible for any single source to tamper the record. Due to intensity of processing required to submit the transaction, some nodes in Blockchain are dedicated for mining and these are referred as miners
+
+![Blockchain logical architecture](https://1drv.ms/i/s!As7OE3cyJeo5j_lPJEEiOqbAT1_cUQ)
