@@ -70,6 +70,7 @@ Blockchain solves the problem by establishing smart contracts between the IoT’
 
 ![Blockchain Scenario 2](https://p4bvwg.bn1304.livefilestore.com/y3mGUFF9ASk-dfxHEn88LNblADZQieqb6yTT14hvkcNFshrhgt0ycv-pBSA2Di--v9EkHTyBbmANe3ZDAzQJADdjWnzug5IvEu2euv-RbC6UeKfQ4FZpsLMSh2_tx34-QTTL1MpAqKkEz3iMQg4SVeABF35LZAk0fZuZsjU68ax164?width=704&height=296&cropmode=none)
 
+
 **Data Insights on Blockchain**
 
  
@@ -93,13 +94,13 @@ In order to build blockchain the technology platform has to support the required
  
 Blockchain as a Service (BaaS) provides a rapid, low-cost, low-risk, and fail-fast platform for organizations to collaborate by experimenting with new business processes—backed by a cloud platform with the largest compliance portfolio in the industry.
  
-Microsoft Blockchain implementation is presented as follows:
+Microsoft Blockchain implementation is presented as follows
 
-![Azure Blockchain Service](https://3w8koa.bn1304.livefilestore.com/y3mEjMvrE9a67VIw4KMOCyBdeghM3FNxXKmhpiT9nFRAZl4KSvIJVLRahrPUI6htBjQAnVLlqvtdr58pux62Pj5lZbbJhPvR0ioKiz-GM4DF8HnlQSLx7BoYDZ29PKLGj2dBwlv_UMOU1W3edzd2m0aKZTjohYydbrvhuwFhAq97Ls?width=995&height=506&cropmode=none)
+![Blockchain service on Azure](https://3w8koa.bn1304.livefilestore.com/y3mEjMvrE9a67VIw4KMOCyBdeghM3FNxXKmhpiT9nFRAZl4KSvIJVLRahrPUI6htBjQAnVLlqvtdr58pux62Pj5lZbbJhPvR0ioKiz-GM4DF8HnlQSLx7BoYDZ29PKLGj2dBwlv_UMOU1W3edzd2m0aKZTjohYydbrvhuwFhAq97Ls?width=995&height=506&cropmode=none)
 
-**Data Insights on Blockchain **
 
- 
+**Blockchain Template on Azure**
+
 Recently a new template is release on Azure for Blockchain. This template fully automates the provisioning of necessary Azure resources like VMs, storage, network settings etc. as well as the configuration of Go Ethereum (geth) and accounts. It also stands up an administration website to monitor the nodes in the network and provide ether to new accounts. 
  
 To know more about the template and implementation please visit site here 
@@ -109,7 +110,9 @@ We at  Data Insights domain have worked on the POC to implement the Blockchain a
 The approach we took is to source the blockchain transactions and leverage Cortana Intelligence Suite. Each committed blockchain data is derived using Blockchain API and through web job its sent as events to Event Hub. Stream Analytics job takes the events and call the machine learning algorithm to identify the clusters in the transactions. The idea behind clusters is to segment transactions as follows:
  
 •	Trends: 
+
 •	Sources:
+
 •	Anomaly detection:
  
 Identified clusters are presented using Power BI. Based on business rules of domain, these clusters can be scored and help in driving the business decisions
